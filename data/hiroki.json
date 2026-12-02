@@ -1,5 +1,29 @@
 [
   {
+    "id": 21197270714,
+    "date": "2026-12-02",
+    "name": "Lunch Run",
+    "type": "ランニング",
+    "distance_km": 4.17,
+    "moving_time_sec": 942,
+    "moving_time_text": "15:42",
+    "pace": "3:46/km",
+    "avg_heartrate": 173,
+    "max_heartrate": 190
+  },
+  {
+    "id": 21197043085,
+    "date": "2026-12-02",
+    "name": "Lunch Run",
+    "type": "ランニング",
+    "distance_km": 2.01,
+    "moving_time_sec": 509,
+    "moving_time_text": "8:29",
+    "pace": "4:13/km",
+    "avg_heartrate": 151,
+    "max_heartrate": 182
+  },
+  {
     "id": 21187837481,
     "date": "2026-12-01",
     "name": "Evening Run",
@@ -2374,29 +2398,5 @@
     "pace": "2:04/km",
     "avg_heartrate": 113,
     "max_heartrate": 119
-  },
-  {
-    "id": 19651365780,
-    "date": "2026-08-08",
-    "name": "Afternoon Run",
-    "type": "ランニング",
-    "distance_km": 2.02,
-    "moving_time_sec": 536,
-    "moving_time_text": "8:56",
-    "pace": "4:25/km",
-    "avg_heartrate": 131,
-    "max_heartrate": 141
-  },
-  {
-    "id": 19626045515,
-    "date": "2026-08-06",
-    "name": "Evening Run",
-    "type": "ランニング",
-    "distance_km": 2.09,
-    "moving_time_sec": 901,
-    "moving_time_text": "15:01",
-    "pace": "7:12/km",
-    "avg_heartrate": 144,
-    "max_heartrate": 158
   }
 ]
