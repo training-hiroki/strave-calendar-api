@@ -1,5 +1,17 @@
 [
   {
+    "id": 21362235922,
+    "date": "2026-12-16",
+    "name": "Afternoon Run",
+    "type": "ランニング",
+    "distance_km": 6.29,
+    "moving_time_sec": 1944,
+    "moving_time_text": "32:24",
+    "pace": "5:09/km",
+    "avg_heartrate": 139,
+    "max_heartrate": 163
+  },
+  {
     "id": 21349729172,
     "date": "2026-12-15",
     "name": "Lunch Run",
@@ -2386,17 +2398,5 @@
     "pace": "5:31/km",
     "avg_heartrate": 142,
     "max_heartrate": 159
-  },
-  {
-    "id": 19765820097,
-    "date": "2026-08-16",
-    "name": "Night Weight Training",
-    "type": "WeightTraining",
-    "distance_km": 0,
-    "moving_time_sec": 1077,
-    "moving_time_text": "17:57",
-    "pace": null,
-    "avg_heartrate": 93,
-    "max_heartrate": 128
   }
 ]
