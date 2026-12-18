@@ -1,5 +1,53 @@
 [
   {
+    "id": 21386929403,
+    "date": "2026-12-18",
+    "name": "Evening Run",
+    "type": "ランニング",
+    "distance_km": 2.35,
+    "moving_time_sec": 1064,
+    "moving_time_text": "17:44",
+    "pace": "7:32/km",
+    "avg_heartrate": 97,
+    "max_heartrate": 106
+  },
+  {
+    "id": 21386291303,
+    "date": "2026-12-18",
+    "name": "Evening Run",
+    "type": "ランニング",
+    "distance_km": 0.16,
+    "moving_time_sec": 25,
+    "moving_time_text": "0:25",
+    "pace": "2:40/km",
+    "avg_heartrate": 126,
+    "max_heartrate": 133
+  },
+  {
+    "id": 21386183562,
+    "date": "2026-12-18",
+    "name": "Evening Run",
+    "type": "ランニング",
+    "distance_km": 2.94,
+    "moving_time_sec": 1099,
+    "moving_time_text": "18:19",
+    "pace": "6:13/km",
+    "avg_heartrate": 125,
+    "max_heartrate": 177
+  },
+  {
+    "id": 21385634770,
+    "date": "2026-12-18",
+    "name": "Afternoon Run",
+    "type": "ランニング",
+    "distance_km": 2.03,
+    "moving_time_sec": 589,
+    "moving_time_text": "9:49",
+    "pace": "4:50/km",
+    "avg_heartrate": 122,
+    "max_heartrate": 166
+  },
+  {
     "id": 21374576103,
     "date": "2026-12-17",
     "name": "Afternoon Run",
@@ -2350,53 +2398,5 @@
     "pace": "5:59/km",
     "avg_heartrate": 156,
     "max_heartrate": 163
-  },
-  {
-    "id": 19792674160,
-    "date": "2026-08-18",
-    "name": "Evening Run",
-    "type": "ランニング",
-    "distance_km": 4.72,
-    "moving_time_sec": 1168,
-    "moving_time_text": "19:28",
-    "pace": "4:08/km",
-    "avg_heartrate": 172,
-    "max_heartrate": 194
-  },
-  {
-    "id": 19792674122,
-    "date": "2026-08-18",
-    "name": "Evening Run",
-    "type": "ランニング",
-    "distance_km": 2.04,
-    "moving_time_sec": 646,
-    "moving_time_text": "10:46",
-    "pace": "5:17/km",
-    "avg_heartrate": 140,
-    "max_heartrate": 157
-  },
-  {
-    "id": 19785731632,
-    "date": "2026-08-18",
-    "name": "Morning Run",
-    "type": "ランニング",
-    "distance_km": 10.01,
-    "moving_time_sec": 3216,
-    "moving_time_text": "53:36",
-    "pace": "5:21/km",
-    "avg_heartrate": 146,
-    "max_heartrate": 168
-  },
-  {
-    "id": 19773076905,
-    "date": "2026-08-17",
-    "name": "Morning Run",
-    "type": "ランニング",
-    "distance_km": 8.95,
-    "moving_time_sec": 3157,
-    "moving_time_text": "52:37",
-    "pace": "5:53/km",
-    "avg_heartrate": 147,
-    "max_heartrate": 170
   }
 ]
