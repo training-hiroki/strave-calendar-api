@@ -1,5 +1,29 @@
 [
   {
+    "id": 21449381058,
+    "date": "2026-12-24",
+    "name": "Morning Run",
+    "type": "ランニング",
+    "distance_km": 2.11,
+    "moving_time_sec": 870,
+    "moving_time_text": "14:30",
+    "pace": "6:52/km",
+    "avg_heartrate": 140,
+    "max_heartrate": 189
+  },
+  {
+    "id": 21449380956,
+    "date": "2026-12-24",
+    "name": "Morning Run",
+    "type": "ランニング",
+    "distance_km": 0.33,
+    "moving_time_sec": 92,
+    "moving_time_text": "1:32",
+    "pace": "4:39/km",
+    "avg_heartrate": 137,
+    "max_heartrate": 156
+  },
+  {
     "id": 21439684847,
     "date": "2026-12-23",
     "name": "Afternoon Run",
@@ -2374,29 +2398,5 @@
     "pace": "5:29/km",
     "avg_heartrate": 152,
     "max_heartrate": 173
-  },
-  {
-    "id": 19829720728,
-    "date": "2026-08-21",
-    "name": "Morning Run",
-    "type": "ランニング",
-    "distance_km": 10.01,
-    "moving_time_sec": 3011,
-    "moving_time_text": "50:11",
-    "pace": "5:01/km",
-    "avg_heartrate": 159,
-    "max_heartrate": 177
-  },
-  {
-    "id": 19822359210,
-    "date": "2026-08-20",
-    "name": "Evening Weight Training",
-    "type": "WeightTraining",
-    "distance_km": 0,
-    "moving_time_sec": 415,
-    "moving_time_text": "6:55",
-    "pace": null,
-    "avg_heartrate": 117,
-    "max_heartrate": 143
   }
 ]
