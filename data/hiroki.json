@@ -1,5 +1,17 @@
 [
   {
+    "id": 21552053075,
+    "date": "2027-01-02",
+    "name": "Lunch Run",
+    "type": "ランニング",
+    "distance_km": 5.66,
+    "moving_time_sec": 1656,
+    "moving_time_text": "27:36",
+    "pace": "4:53/km",
+    "avg_heartrate": 126,
+    "max_heartrate": 143
+  },
+  {
     "id": 21543665288,
     "date": "2027-01-01",
     "name": "Evening Run",
@@ -2386,17 +2398,5 @@
     "pace": "5:51/km",
     "avg_heartrate": 149,
     "max_heartrate": 155
-  },
-  {
-    "id": 19891597111,
-    "date": "2026-08-25",
-    "name": "Evening Run",
-    "type": "ランニング",
-    "distance_km": 6.66,
-    "moving_time_sec": 1801,
-    "moving_time_text": "30:01",
-    "pace": "4:31/km",
-    "avg_heartrate": 161,
-    "max_heartrate": 187
   }
 ]
